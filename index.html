@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Candidate Evaluation System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>AI-Powered Candidate Evaluation</h1>
+            <p class="subtitle">Streamline candidate comparison with skills-based metrics and reduce time-to-hire</p>
+        </header>
+
+        <div class="dashboard">
+            <!-- Left Panel - Candidate Pool -->
+            <div class="panel">
+                <h2>Candidate Pool</h2>
+                <div class="search-box">
+                    <input type="text" id="searchInput" placeholder="Search candidates by skills...">
+                    <button id="searchBtn">Search</button>
+                </div>
+                <div class="candidate-list" id="candidateList">
+                    <!-- Candidates will be loaded here -->
+                </div>
+            </div>
+
+            <!-- Right Panel - Comparison -->
+            <div class="panel">
+                <h2>Candidate Comparison</h2>
+                <div class="comparison-area">
+                    <div class="comparison-cards">
+                        <!-- Candidate A -->
+                        <div class="comparison-card" id="candidateA">
+                            <div class="card-header">
+                                <h3>Candidate A</h3>
+                                <div class="efficiency-score" id="scoreA">Score: 0</div>
+                            </div>
+                            <div class="skills-container" id="skillsA">
+                                <p class="no-data">Select a candidate</p>
+                            </div>
+                            <div class="match-percentage" id="matchA">Role Match: 0%</div>
+                        </div>
+                        
+                        <!-- VS Badge -->
+                        <div class="vs-badge">VS</div>
+                        
+                        <!-- Candidate B -->
+                        <div class="comparison-card" id="candidateB">
+                            <div class="card-header">
+                                <h3>Candidate B</h3>
+                                <div class="efficiency-score" id="scoreB">Score: 0</div>
+                            </div>
+                            <div class="skills-container" id="skillsB">
+                                <p class="no-data">Select a candidate</p>
+                            </div>
+                            <div class="match-percentage" id="matchB">Role Match: 0%</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Action Buttons -->
+                    <div class="action-buttons">
+                        <button class="swap-button" id="swapButton">
+                            <span class="swap-icon">⇄</span>
+                            Swap Candidates
+                        </button>
+                        <button class="analyze-button" id="analyzeButton">
+                            <span class="analyze-icon">🔍</span>
+                            AI Analysis
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Metrics -->
+                <div class="metrics">
+                    <div class="metric-card">
+                        <div class="metric-icon">🎯</div>
+                        <div class="metric-label">Skills Match</div>
+                        <div class="metric-value" id="skillsMatch">0%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon">📊</div>
+                        <div class="metric-label">Experience Level</div>
+                        <div class="metric-value" id="experienceLevel">0%</div>
+                    </div>
+                    <div class="metric-card">
+                        <div class="metric-icon">🤝</div>
+                        <div class="metric-label">Cultural Fit</div>
+                        <div class="metric-value" id="culturalFit">0%</div>
+                    </div>
+                </div>
+
+                <!-- AI Insights -->
+                <div class="ai-insights">
+                    <h3>AI Insights</h3>
+                    <div class="insights-content" id="insightsContent">
+                        Select two candidates to get AI-powered insights...
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
